@@ -1,4 +1,4 @@
-[![Matt9x — Open the Press Run portfolio](./assets/press-run.gif)](https://matt9x.github.io/)
+[![Matt9x — Open the Field Notes portfolio](./assets/field-notes.gif)](https://matt9x.github.io/)
 
 <p align="center">
   <a href="https://matt9x.github.io/"><strong>Portfolio ↗</strong></a>
